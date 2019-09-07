@@ -1,0 +1,1 @@
+I'll post general git and Linux notes here, stuff that applies to all companies.
