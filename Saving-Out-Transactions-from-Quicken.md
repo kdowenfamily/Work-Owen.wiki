@@ -6,6 +6,7 @@ These instructions were from my MacBook.
 2. In the navigation panel, go to My Savings (or some other account you want to divide up).
 3. In the main panel, select the date range you want.
 4. From the File menu at the top, pull down **Export > Register Transactions to CSV File...**.
+   ![](https://github.com/kdowenfamily/Work-Owen/blob/master/wiki/quicken/Screen%20Shot%202019-09-14%20at%203.55.23%20PM.png)
    A little **Export Options** pop-up appears.
 5. Select **All Visible Options**, check off **Include Scheduled Transactions**, and click **Next**.
    The pop-up changes to select the name and location of the CSV.
