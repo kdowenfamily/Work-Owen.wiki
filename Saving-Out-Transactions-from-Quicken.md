@@ -9,6 +9,9 @@ These instructions were from my MacBook.
    ![](https://github.com/kdowenfamily/Work-Owen/blob/master/wiki/quicken/Screen%20Shot%202019-09-14%20at%203.55.23%20PM.png)
    A little **Export Options** pop-up appears.
 5. Select **All Visible Options**, check off **Include Scheduled Transactions**, and click **Next**.
+   ![](https://github.com/kdowenfamily/Work-Owen/blob/master/wiki/quicken/Screen%20Shot%202019-09-14%20at%203.55.53%20PM.png)
    The pop-up changes to select the name and location of the CSV.
 6. Select the CSV file's name and location, and click **Save**.
+   ![](https://github.com/kdowenfamily/Work-Owen/blob/master/wiki/quicken/Screen%20Shot%202019-09-14%20at%203.56.14%20PM.png)
 7. Find the CSV file with **Finder** and move it to ~/Work-Owen/pythonstuff/savings_account/data/private.
+   ![](https://github.com/kdowenfamily/Work-Owen/blob/master/wiki/quicken/Screen%20Shot%202019-09-14%20at%203.59.16%20PM.png)
