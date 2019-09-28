@@ -164,34 +164,34 @@ My name is Lindsey.  Welcome to the vault.  How can I help you?
 
 Buckets:
 
-  1. Home Maintenance         2886.92
-  2. Home Improvement         1461.96
-  3. Oil                      3294.08
-  4. AAA                      304.00
-  5. Pool Care                942.87
-  6. Lawn Care                564.00
-  7. Vacation                 2789.50
-  8. Party                    1119.00
+  1. Home Maintenance         1000.50
+  2. Home Improvement         500.00
+  3. Oil                      400.00
+  4. AAA                      50.00
+  5. Pool Care                200.00
+  6. Lawn Care                200.00
+  7. Vacation                 1000.50
+  8. Party                    1000.00
   9. Babysitter               0.00  
  10. Kid Activities           0.00  
- 11. Magazines                75.03 
+ 11. Magazines                50.00 
  12. Car Insurance            0.00  
- 13. Car Maintenance          1427.00
- 14. Car Savings              4314.00
- 15. Clothes                  1430.91
- 16. Gifts                    3142.02
- 17. Dan Swan's Taxes         146.63
- 18. Dan Life Insurance       655.00
+ 13. Car Maintenance          500.00
+ 14. Car Savings              750.00
+ 15. Clothes                  200.00
+ 16. Gifts                    600.00
+ 17. Dan Swan's Taxes         50.00
+ 18. Dan Life Insurance       300.00
  19. Grammy                   0.00  
- 20. Kathy Hair               22.50 
- 21. Kathy Life Insurance     326.50
- 22. Water                    1303.47
+ 20. Kathy Hair               20.50 
+ 21. Kathy Life Insurance     300.50
+ 22. Water                    300.00
  23. Taxes                    5.00  
  24. Charity                  10.00 
  25. Slush                    0.00   (default)
  26. Cash Flow                0.00  
 
-Total:  26220.39
+Total:  7387.00
 
 Enter an amount, a source bucket and a destination bucket ('q' to quit): 
 ```
@@ -224,34 +224,34 @@ Enter an amount, a source bucket and a destination bucket ('q' to quit):  200 8 
 
 Buckets:
 
-  1. Home Maintenance         2886.92
-  2. Home Improvement         1661.96
-  3. Oil                      3294.08
-  4. AAA                      304.00
-  5. Pool Care                942.87
-  6. Lawn Care                564.00
-  7. Vacation                 2789.50
-  8. Party                    919.00
+  1. Home Maintenance         1000.50
+  2. Home Improvement         700.00
+  3. Oil                      400.00
+  4. AAA                      50.00
+  5. Pool Care                200.00
+  6. Lawn Care                200.00
+  7. Vacation                 1000.50
+  8. Party                    800.00
   9. Babysitter               0.00  
  10. Kid Activities           0.00  
- 11. Magazines                75.03 
+ 11. Magazines                50.00 
  12. Car Insurance            0.00  
- 13. Car Maintenance          1427.00
- 14. Car Savings              4314.00
- 15. Clothes                  1430.91
- 16. Gifts                    3142.02
- 17. Dan Swan's Taxes         146.63
- 18. Dan Life Insurance       655.00
+ 13. Car Maintenance          500.00
+ 14. Car Savings              750.00
+ 15. Clothes                  200.00
+ 16. Gifts                    600.00
+ 17. Dan Swan's Taxes         50.00
+ 18. Dan Life Insurance       300.00
  19. Grammy                   0.00  
- 20. Kathy Hair               22.50 
- 21. Kathy Life Insurance     326.50
- 22. Water                    1303.47
+ 20. Kathy Hair               20.50 
+ 21. Kathy Life Insurance     300.50
+ 22. Water                    300.00
  23. Taxes                    5.00  
  24. Charity                  10.00 
  25. Slush                    0.00   (default)
  26. Cash Flow                0.00  
 
-Total:  26220.39
+Total:  7387.00
 
 Enter an amount, a source bucket and a destination bucket ('q' to quit):  
 ```
@@ -273,34 +273,34 @@ CSV is in /tmp/savings.csv
 
 Name:  Savings
 
-  1. Home Maintenance         2886.92
-  2. Home Improvement         1661.96
-  3. Oil                      3294.08
-  4. AAA                      304.00
-  5. Pool Care                942.87
-  6. Lawn Care                564.00
-  7. Vacation                 2789.50
-  8. Party                    919.00
+  1. Home Maintenance         1000.50
+  2. Home Improvement         700.00
+  3. Oil                      400.00
+  4. AAA                      50.00
+  5. Pool Care                200.00
+  6. Lawn Care                200.00
+  7. Vacation                 1000.50
+  8. Party                    800.00
   9. Babysitter               0.00  
  10. Kid Activities           0.00  
- 11. Magazines                75.03 
+ 11. Magazines                50.00 
  12. Car Insurance            0.00  
- 13. Car Maintenance          1427.00
- 14. Car Savings              4314.00
- 15. Clothes                  1430.91
- 16. Gifts                    3142.02
- 17. Dan Swan's Taxes         146.63
- 18. Dan Life Insurance       655.00
+ 13. Car Maintenance          500.00
+ 14. Car Savings              750.00
+ 15. Clothes                  200.00
+ 16. Gifts                    600.00
+ 17. Dan Swan's Taxes         50.00
+ 18. Dan Life Insurance       300.00
  19. Grammy                   0.00  
- 20. Kathy Hair               22.50 
- 21. Kathy Life Insurance     326.50
- 22. Water                    1303.47
+ 20. Kathy Hair               20.50 
+ 21. Kathy Life Insurance     300.50
+ 22. Water                    300.00
  23. Taxes                    5.00  
  24. Charity                  10.00 
  25. Slush                    0.00   (default)
  26. Cash Flow                0.00  
 
-Total:  26220.39
+Total:  7387.00
 ```
 
 # Moving the CSV to Its New Home
